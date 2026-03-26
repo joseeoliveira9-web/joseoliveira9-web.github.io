@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio - José Eduardo</title>
+
+    <style>
+        /* // RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* // FUNDO DO SITE */
+        body {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #333;
+        }
+
+        /* // MENU */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00e0ff;
+            transform: scale(1.1);
+        }
+
+        /* // SEÇÕES */
+        section {
+            padding: 80px 20px;
+            text-align: center;
+            animation: fade 1.5s;
+        }
+
+        /* // ANIMAÇÃO */
+        @keyframes fade {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* // CONTAINER */
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        /* // FOTO */
+        .foto {
+            width: 160px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 5px solid #2a5298;
+        }
+
+        /* // TITULOS */
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #2a5298;
+        }
+
+        /* // PROJETOS */
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        /* // CARD */
+        .card {
+            background: #f4f4f4;
+            width: 220px;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* // FORM */
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        input,
+        textarea {
+            width: 260px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #2a5298;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #1e3c72;
+            transform: scale(1.05);
+        }
+
+        /* // RODAPÉ */
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <nav>
+
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+
+    </nav>
+
+    <!-- INICIO -->
+    <section id="inicio">
+
+        <div class="container">
+
+            <img src="https://via.placeholder.com/160" class="foto">
+
+            <h1>José Eduardo Rosa de Oliveira</h1>
+
+            <p>
+                Olá! Meu nome é José Eduardo Rosa de Oliveira e atualmente faço curso no SENAI.
+                Estou aprendendo desenvolvimento web e tenho interesse em tecnologia
+                e criação de sites.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+
+        <div class="container">
+
+            <h2>Sobre Mim</h2>
+
+            <p>
+                Sou estudante e faço curso no SENAI, onde estou aprendendo HTML, CSS
+                e programação.
+            </p>
+
+            <br>
+
+            <p>
+                Gosto muito de animais e tenho um carinho especial por aves,
+                que são meus animais favoritos.
+            </p>
+
+            <br>
+
+            <p>
+                Meu objetivo é continuar aprendendo tecnologia e me tornar
+                um desenvolvedor no futuro.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos">
+
+        <div class="container">
+
+            <h2>Meus Projetos</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Tabuada em PHP</h3>
+                    <p>Programa que gera tabuadas usando laços de repetição.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Sistema de Cadastro</h3>
+                    <p>Projeto simples com formulário e resultado.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Carrinho de Compras</h3>
+                    <p>Simulação de compras com cálculo de valores.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Site Portfólio</h3>
+                    <p>Meu primeiro site pessoal usando HTML e CSS.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+
+        <div class="container">
+
+            <h2>Contato</h2>
+
+            <p>Email: jose@email.com</p>
+            <p>Telefone: (14) 99999-9999</p>
+            <p>GitHub: github.com/jose</p>
+
+            <form>
+
+                <input type="text" placeholder="Seu nome">
+
+                <input type="email" placeholder="Seu email">
+
+                <textarea placeholder="Mensagem"></textarea>
+
+                <button>Enviar</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>© 2026 - Portfólio de José Eduardo Rosa de Oliveira</p>
+
+    </footer>
+
+</body>
+
+</html>
